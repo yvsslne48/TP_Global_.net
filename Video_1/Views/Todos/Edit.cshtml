@@ -1,0 +1,49 @@
+﻿@model Video_1.ViewModels.TodoEditVM
+@using Video_1.Enums
+
+@{
+    ViewData["Title"] = "Modifier Todo";
+    var index = ViewBag.Index;
+}
+
+<h1>Modifier Todo</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" name="index" value="@index" />
+
+    <div class="mb-3">
+        <label asp-for="Libelle" class="form-label"></label>
+        <input asp-for="Libelle" class="form-control" />
+        <span asp-validation-for="Libelle" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <input asp-for="Description" class="form-control" />
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DateLimite" class="form-label"></label>
+        <input asp-for="DateLimite" class="form-control" />
+        <span asp-validation-for="DateLimite" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Statut" class="form-label"></label>
+        <select asp-for="Statut"
+                asp-items="Html.GetEnumSelectList<State>()"
+                class="form-control">
+        </select>
+        <span asp-validation-for="Statut" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Enregistrer</button>
+    <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

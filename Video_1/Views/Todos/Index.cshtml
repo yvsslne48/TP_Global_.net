@@ -1,0 +1,77 @@
+﻿@* hna kan9olo l view belli Model howa List<Todo> *@
+ @model List<Video_1.Models.Todo>
+
+@using Video_1.Enums               @* bach n9dro n-affichiw Statut ila htaghna Enum *@
+
+@{
+    ViewData["Title"] = "Liste des Todos";
+}
+
+<h1>Liste des Todos</h1>
+
+<p>
+    @* had ViewBag.count jaya men controller: ViewBag.count = list.Count; *@
+    Le nombre est <strong>@ViewBag.count</strong>
+</p>
+
+<p>
+    @* bouton bach nmchiw l'action Add o n'ajouti todo jdid *@
+    <a asp-action="Add" class="btn btn-primary">Ajouter un todo</a>
+</p>
+
+@* Table principale li kat-affichi list dyal todos *@
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Libellé</th>
+            <th>Description</th>
+            <th>Date limite</th>
+            <th>Statut</th>
+            <th>Actions</th> @* colonne dial Edit/Delete *@
+        </tr>
+    </thead>
+    <tbody>
+        @* kanst3mlo for bach n3rfo index dyal kol élément (0,1,2,...) *@
+        @for (int i = 0; i < Model.Count; i++)
+        {
+            var item = Model[i];   @* item howa Todo wahed men l-list *@
+            <tr>
+                <td>@item.Libelle</td>
+                <td>@item.Description</td>
+                <td>@item.DateLimite.ToShortDateString()</td>
+                <td>@item.Statut</td>
+
+                <td>
+                    @* ====== BOUTON EDIT ====== *@
+                    @* kaymchi l action Edit dyal TodosController
+                       o kaypassi index dyal had todo f querystring: ?index=i *@
+                    <a asp-action="Edit"
+                       asp-route-index="@i"
+                       class="btn btn-sm btn-warning">
+                        Edit
+                    </a>
+
+                    @* ====== BOUTON DELETE ====== *@
+                    @* Delete hiya action [HttpPost], donc khassna <form> method="post"
+                       o asp-route-index="@i" bach n3rfo acharno todo ghadi n7iydu *@
+                    <form asp-action="Delete"
+                          asp-route-index="@i"
+                          method="post"
+                          style="display:inline">
+                        <button type="submit"
+                                class="btn btn-sm btn-danger"
+                                onclick="return confirm('Supprimer ce todo ?');">
+                            Delete
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@* Optionnel: ila ma kaynach tous, n9dro n'affichiw message *@
+@if (Model == null || !Model.Any())
+{
+    <p>Aucun todo pour le moment.</p>
+}

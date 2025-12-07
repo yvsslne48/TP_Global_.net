@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\viewmodels\\todoeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\viewmodels\\todoeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\services\\sessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\services\\sessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\services\\isessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\services\\isessionmanagerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\mappers\\todomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\logs\\actions.log||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\logs\\actions.log||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\filters\\themecookiefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\filters\\themecookiefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\todos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\todos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|c:\\users\\lenovo\\source\\repos\\tp_global_.net\\video_1\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B0B774-3D86-84C2-4673-B2D60F803A8C}|Video_1\\Video_1.csproj|solutionrelative:video_1\\views\\todos\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T12:44:56.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T12:44:52.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T12:44:32.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Program.cs",
+              "RelativeDocumentMoniker": "Video_1\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Program.cs",
+              "RelativeToolTip": "Video_1\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:37:41.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Filters\\AuthFilter.cs",
+              "RelativeDocumentMoniker": "Video_1\\Filters\\AuthFilter.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Filters\\AuthFilter.cs",
+              "RelativeToolTip": "Video_1\\Filters\\AuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:37:37.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoggingFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Filters\\LoggingFilter.cs",
+              "RelativeDocumentMoniker": "Video_1\\Filters\\LoggingFilter.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Filters\\LoggingFilter.cs",
+              "RelativeToolTip": "Video_1\\Filters\\LoggingFilter.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:38:07.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T12:44:29.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Services\\SessionManagerService.cs",
+              "RelativeDocumentMoniker": "Video_1\\Services\\SessionManagerService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Services\\SessionManagerService.cs",
+              "RelativeToolTip": "Video_1\\Services\\SessionManagerService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:00:52.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TodoAddVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\ViewModels\\TodoAddVM.cs",
+              "RelativeDocumentMoniker": "Video_1\\ViewModels\\TodoAddVM.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\ViewModels\\TodoAddVM.cs",
+              "RelativeToolTip": "Video_1\\ViewModels\\TodoAddVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:11:05.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TodoEditVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\ViewModels\\TodoEditVM.cs",
+              "RelativeDocumentMoniker": "Video_1\\ViewModels\\TodoEditVM.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\ViewModels\\TodoEditVM.cs",
+              "RelativeToolTip": "Video_1\\ViewModels\\TodoEditVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:50:53.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T22:59:43.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T23:21:39.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ISessionManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Services\\ISessionManagerService.cs",
+              "RelativeDocumentMoniker": "Video_1\\Services\\ISessionManagerService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Services\\ISessionManagerService.cs",
+              "RelativeToolTip": "Video_1\\Services\\ISessionManagerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:21:38.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Models\\Todo.cs",
+              "RelativeDocumentMoniker": "Video_1\\Models\\Todo.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Models\\Todo.cs",
+              "RelativeToolTip": "Video_1\\Models\\Todo.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:09:46.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Video_1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Video_1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T20:08:02.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TodoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Mappers\\TodoMapper.cs",
+              "RelativeDocumentMoniker": "Video_1\\Mappers\\TodoMapper.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Mappers\\TodoMapper.cs",
+              "RelativeToolTip": "Video_1\\Mappers\\TodoMapper.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:34:30.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "actions.log",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Logs\\actions.log",
+              "RelativeDocumentMoniker": "Video_1\\Logs\\actions.log",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Logs\\actions.log",
+              "RelativeToolTip": "Video_1\\Logs\\actions.log",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-07T12:40:20.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "State.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Enums\\State.cs",
+              "RelativeDocumentMoniker": "Video_1\\Enums\\State.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Enums\\State.cs",
+              "RelativeToolTip": "Video_1\\Enums\\State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:14:01.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Video_1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Video_1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwDYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:01:41.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "Video_1\\Controllers\\TodosController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "Video_1\\Controllers\\TodosController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwEUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:23:29.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ThemeCookieFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Filters\\ThemeCookieFilter.cs",
+              "RelativeDocumentMoniker": "Video_1\\Filters\\ThemeCookieFilter.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Filters\\ThemeCookieFilter.cs",
+              "RelativeToolTip": "Video_1\\Filters\\ThemeCookieFilter.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:37:54.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Todos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Todos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Todos\\Edit.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Todos\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T00:49:51.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Video_1\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Video_1\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-06T23:52:26.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Todos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Todos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Todos\\Index.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Todos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T14:32:42.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Todos\\Add.cshtml",
+              "RelativeDocumentMoniker": "Video_1\\Views\\Todos\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\TP_Global_.net\\Video_1\\Views\\Todos\\Add.cshtml",
+              "RelativeToolTip": "Video_1\\Views\\Todos\\Add.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAADUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T14:37:31.666Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
